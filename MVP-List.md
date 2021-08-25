@@ -11,6 +11,20 @@ spice is a clone of Yelp- a website that crowdsources restaurant reviews and inf
  * Users cannot leave reviews unless logged in. 
  * Users can browse restaurants and read reviews without having to log in. 
 ### 4. Business Page (2 days)
-
-
+ * Business pages will be accessible from the search feature. 
+ * Business pages will contain relevant business information (hours, location, services, etc.)
+ * Business pages will contain reviews left by users. 
+ * Users can navigate business pages and read reviews. Logged in users can write reviews.
+### 5. Search / Filters (2.5 days)
+ * Users can utilize a search bar to find specific restaurants/businesses that match their search criteria. 
+ * Users can filter search results (ex: searching 'sushi' will bring up sushi restaurants).
+ * Pressing enter or clicking the search button will display a page of search results.
+### 6. Reviews / Ratings (2 days)
+ * Logged in users can leave reviews on business pages. 
+ * Users can edit their reviews. 
+ * Users can views other user reviews on business pages. 
+ * Users can leave ratings between 1 and 5 stars, inclusive. 
+### 7. Map (2.5 days)
+ * Users can see restaurant and business locations on a map. 
+ * Users can click on those map icons to visit that business's page. 
 
