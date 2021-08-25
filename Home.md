@@ -3,4 +3,4 @@ Welcome to the spice wiki!
 # spice Proposal 
 
 ## Design Docs 
-* MVP List
+* [MVP List](https://github.com/simonpuno/spice/wiki/MVP-List)
