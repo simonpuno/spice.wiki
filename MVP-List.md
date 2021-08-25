@@ -28,3 +28,8 @@ spice is a clone of Yelp- a website that crowdsources restaurant reviews and inf
  * Users can see restaurant and business locations on a map. 
  * Users can click on those map icons to visit that business's page. 
 
+##Bonus 
+
+### Profile 
+* Users can create a profile and see their reviews and save businesses to view later.
+
