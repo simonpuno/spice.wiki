@@ -22,7 +22,7 @@ spice is a clone of Yelp- a website that crowdsources restaurant reviews and inf
 ### 6. Reviews / Ratings (2 days)
  * Logged in users can leave reviews on business pages. 
  * Users can edit their reviews. 
- * Users can views other user reviews on business pages. 
+ * Users can view other user reviews on business pages. 
  * Users can leave ratings between 1 and 5 stars, inclusive. 
 ### 7. Map (2.5 days)
  * Users can see restaurant and business locations on a map. 
