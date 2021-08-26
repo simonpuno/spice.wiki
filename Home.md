@@ -4,3 +4,4 @@ Welcome to the spice wiki!
 
 ## Design Docs 
 * [MVP List](https://github.com/simonpuno/spice/wiki/MVP-List)
+* [Schema](https://github.com/simonpuno/spice/wiki/Schema)
