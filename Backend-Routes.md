@@ -31,7 +31,7 @@
 
 Note: these reviews must be tied to both a user and a business through foreign keys. Might not be the best approach to do these nested routes. 
 
-### `reviews` (other option to avoid nested routes for reviews)
+### `reviews` (other option to avoid nested routes)
 * `GET /api/reviews` show reviews- must filter somehow by `user_id` or `business_id`
 * `GET /api/reviews/:id` show specific review 
 * `POST /api/reviews` write a review, must be tied to both a user and a business
