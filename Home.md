@@ -6,3 +6,4 @@ Welcome to the spice wiki!
 * [MVP List](https://github.com/simonpuno/spice/wiki/MVP-List)
 * [Schema](https://github.com/simonpuno/spice/wiki/Schema)
 * [Backend Routes](https://github.com/simonpuno/spice/wiki/Backend-Routes)
+* [Sample State](https://github.com/simonpuno/spice/wiki/Sample-State)
