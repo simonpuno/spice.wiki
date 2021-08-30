@@ -82,7 +82,8 @@
         }
     },
     session: {
-        currentUserId: 2
+        currentUserId: 2,
+        modal: false
     },
     errors: {
         login: ['Wrong username or password!']
