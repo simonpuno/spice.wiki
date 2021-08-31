@@ -27,7 +27,12 @@ The following routes will be defined inside the `App` component. They will rende
         * `SearchBar`
 * `/businesses`
     * `BusinessIndex`
+        * `BusinessIndexItem`
     * `Map`
 * `/businesses/:businessId`
-    * ``
+    * `BusinessDetails`
+    * `ReviewsIndex`
+        * `ReviewsIndexItem`
+* `/businesses/:businessId/reviews/new`
+    * `ReviewForm`
 
