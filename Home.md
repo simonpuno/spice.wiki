@@ -7,3 +7,4 @@ Welcome to the spice wiki!
 * [Schema](https://github.com/simonpuno/spice/wiki/Schema)
 * [Backend Routes](https://github.com/simonpuno/spice/wiki/Backend-Routes)
 * [Sample State](https://github.com/simonpuno/spice/wiki/Sample-State)
+* [Frontend Routes](https://github.com/simonpuno/spice/wiki/Frontend-Routes)
