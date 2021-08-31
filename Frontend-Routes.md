@@ -40,6 +40,8 @@ The following routes will be defined inside the `App` component. They will rende
     * `ReviewsIndex`
         * `ReviewsIndexItem`
 
+I'm still learning how to utilize the url query string for this app's search functionality. I'll need to use the query string parameters to query the database and return results to populate the `BusinessIndex` component.
+
 ## Modals:
 
 Still unsure if I will use modals. I don't seem to need to, but I think they're cool, so I'd like to.
