@@ -27,8 +27,8 @@
 | `zip_code`        | integer   |  |
 | `hours`       | string   | not null                       |
 | `description` | text   |                                |
-| `latitude`        | integer   |  |
-| `longitude`        | integer   | |
+| `lat`        | float   |  |
+| `long`        | float   | |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
