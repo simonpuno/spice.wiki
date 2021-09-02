@@ -62,3 +62,12 @@
 | `type`        | string   | not null |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
+
+## **`business_types`** (joins table)
+
+| Column Name | Datatype | Details  |
+|-------------|----------|----------|
+| `business_id` | integer  | not null |
+| `type_id`     | integer  | not null |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
