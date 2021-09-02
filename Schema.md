@@ -5,7 +5,11 @@
 | Column Name     | Datatype | Details                     |
 |-----------------|----------|-----------------------------|
 | `id`             | integer  | primary key, not null, indexed       |
-| `username`        | string   | not null, unique, limit: 12 |
+| `first_name`        | string   | not null |
+| `last_name`        | string   | not null |
+| `email`        | string   | not null, unique, indexed |
+| `zipcode`        | integer   | not null |
+| `birthday`        | date   |  |
 | `password_digest` | string   | not null                    |
 | `session_token`   | string   | not null, unique, indexed   |
 | `created_at`      | datetime | not null                    |
@@ -20,8 +24,7 @@
 | `type`        | string   | not null, indexed              |
 | `address`    | string   | not null                       |
 | `hours`       | string   | not null                       |
-| `rating`      | integer  |                                |
-| `description` | string   |                                |
+| `description` | text   |                                |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
@@ -29,13 +32,14 @@
 * `Rating` refers to star rating of restaurant. Not sure yet how I will use that integer to display stars on the screen. 
 * Unsure about adding a column for reviews, but I don't think I need one. Reviews will be a separate table. 
 * `Description` will be a description of the business (a bio).
+* Average rating can be calculated using ActiveRecord association or SQL query. Does not need to be it's own column.
 
 ## **`reviews`** 
 
 | Column Name | Datatype | Details                        |
 |-------------|----------|--------------------------------|
 | `id`          | integer  | primary key, not null, indexed |
-| `content`    | string   | not null                       |
+| `content`    | text   | not null                       |
 | `rating`      | integer  | not null                       |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `business_id` | integer  | not null, indexed, foreign key |
