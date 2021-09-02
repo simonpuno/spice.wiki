@@ -28,7 +28,7 @@
 | `hours`       | string   | not null                       |
 | `description` | text   |                                |
 | `lat`        | float   |  |
-| `long`        | float   | |
+| `lng`        | float   | |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
