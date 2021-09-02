@@ -23,8 +23,12 @@
 | `biz_name`    | string   | not null                       |
 | `type`        | string   | not null, indexed              |
 | `address`    | string   | not null                       |
+| `city`        | string   | |
+| `zip_code`        | integer   |  |
 | `hours`       | string   | not null                       |
 | `description` | text   |                                |
+| `latitude`        | integer   |  |
+| `longitude`        | integer   | |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
