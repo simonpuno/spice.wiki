@@ -35,6 +35,8 @@ The following routes will be defined inside the `App` component. They will rende
         * `ReviewsIndexItem`
 * `/businesses/:businessId/reviews/new`
     * `ReviewForm`
+* `/businesses/:businessId/reviews/edit`
+    * `ReviewForm`
 * `/users/:userId`
     * `UserDetails`
     * `ReviewsIndex`
@@ -44,6 +46,5 @@ I'm still learning how to utilize the url query string for this app's search fun
 
 ## Modals:
 
-Still unsure if I will use modals. I don't seem to need to, but I think they're cool, so I'd like to.
-* Sign In
+None. Actual Yelp site does not use modals.
 
