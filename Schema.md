@@ -54,3 +54,11 @@
 * `Rating` is the user's rating of the business. 
 * `user_id` refers to user that wrote the review.
 * `business_id` is the business for which the review was written. 
+
+## **`types`** (of businesses)
+
+| Column Name | Datatype | Details  |
+|-------------|----------|----------|
+| type        | string   | not null |
+| created_at  | datetime | not null |
+| updated_at  | datetime | not null |
