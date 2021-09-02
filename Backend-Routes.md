@@ -21,6 +21,7 @@
 * `GET /api/businesses` return list of businesses- unsure how I will implement search filtering yet(perhaps utilize the query string)
 * `GET /api/businesses/:id` view business page, see reviews written about the business, business info, and photos
 * `DELETE /api/businesses/:id` delete a business page, including its reviews
+
 Note: CRUD actions for businesses will be BONUS content. 
 
 ### `reviews`
