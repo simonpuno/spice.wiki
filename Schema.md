@@ -59,6 +59,7 @@
 
 | Column Name | Datatype | Details  |
 |-------------|----------|----------|
+| `id`       | integer | not null, primary key |
 | `type`        | string   | not null |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
@@ -67,7 +68,19 @@
 
 | Column Name | Datatype | Details  |
 |-------------|----------|----------|
-| `business_id` | integer  | not null |
-| `type_id`     | integer  | not null |
+| `id`       | integer | not null, primary key |
+| `business_id` | integer  | not null, foreign key |
+| `type_id`     | integer  | not null, foreign key |
+| `created_at`  | datetime | not null |
+| `updated_at`  | datetime | not null |
+
+* `business_id` and `type_id` will be foreign keys for joins table. `business_id` references `businesses` and `type_id` references `types`
+
+## **`cities`**
+
+| Column Name | Datatype | Details  |
+|-------------|----------|----------|
+| `id`       | integer | not null, primary key |
+| `city` | string  | not null, unique|
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
