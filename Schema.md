@@ -21,9 +21,9 @@
 |-------------|----------|--------------------------------|
 | `id`         | integer  | primary key, not null, indexed |
 | `biz_name`    | string   | not null                       |
-| `type`        | string   | not null, indexed              |
+| `type_id`        | integer   | not null, indexed, foreign_key |
 | `address`    | string   | not null                       |
-| `city`        | string   | |
+| `city_id`        | string   | not null, indexed, foreign_key |
 | `zip_code`        | integer   |  |
 | `hours`       | string   | not null                       |
 | `description` | text   |                                |
