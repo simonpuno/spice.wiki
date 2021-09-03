@@ -32,11 +32,9 @@
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
-* `Type` will refer to type of business (ex: sushi, burger, etc.). Indexed for faster lookup when using search functionality.
-* `Rating` refers to star rating of restaurant. Not sure yet how I will use that integer to display stars on the screen. 
-* Unsure about adding a column for reviews, but I don't think I need one. Reviews will be a separate table. 
 * `Description` will be a description of the business (a bio).
-* Average rating can be calculated using ActiveRecord association or SQL query. Does not need to be it's own column.
+* Average rating can be calculated using ActiveRecord association or SQL query. Does not need to be its own column.
+* Foreign keys for `city_id` and `type_id` that will reference `cities` and `types` tables, respectively.
 
 ## **`reviews`** 
 
