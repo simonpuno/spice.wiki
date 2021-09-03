@@ -8,7 +8,7 @@
 | `first_name`        | string   | not null |
 | `last_name`        | string   | not null |
 | `email`        | string   | not null, unique, indexed |
-| `zipcode`        | integer   | not null |
+| `zip`        | integer   | not null |
 | `birthday`        | date   |  |
 | `password_digest` | string   | not null                    |
 | `session_token`   | string   | not null, unique, indexed   |
