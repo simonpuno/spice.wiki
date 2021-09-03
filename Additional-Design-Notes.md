@@ -1,10 +1,10 @@
 ### Query String
-I need to research how to effectively utilize the query string given to me through the params. Query string will be populated through the search bar (user input). I'll need to take the query params and use that to search the database and return the appropriate results (JSON) to populate the `BusinessIndex` component. 
+I need to research how to effectively utilize the query string given to me through the params. Query string will be populated through the search bar (user input). I'll need to take the query params and use that to search the database and return the appropriate results (JSON) to populate the `BusinessIndex` component. How do I access the query string within the `controllers`??
 
 ***
 
 ### Map
-I am unsure how to implement the map feature right now. I need to do additional research. 
+Use BenchBnB project as a guide. Google Maps JS API key acquired. Make sure to keep it secure!! 
 
 ***
 
