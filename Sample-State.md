@@ -66,7 +66,7 @@
         filters: {
             bounds: {northEast: 0.0, southWest: 0.0}
         }
-    }
+    },
     errors: {
         login: ['Wrong username or password!']
     }
